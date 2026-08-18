@@ -1,0 +1,24 @@
+.favorite-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.favorite-btn:hover {
+  transform: scale(1.1);
+  color: var(--danger);
+}
+
+.favorite-btn.active {
+  color: var(--danger);
+  background: #fef2f2;
+}
